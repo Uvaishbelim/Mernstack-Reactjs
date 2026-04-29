@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "name": "alice",
+      "age": "13",
+      "id": "bGZ9Q2WxDqI"
+    }
+  ],
+  "category": [],
+  "products": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

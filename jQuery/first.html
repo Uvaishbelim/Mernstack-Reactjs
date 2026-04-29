@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo">hii</div>
+    <button onclick="abc()">change name</button>
+    <div id="demo1">test</div>
+    <button id="btn1">Button 2</button>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script>
+        function abc(){
+            $('#demo').html("<b>Hello</b>")
+            $('#demo').css("color","red")
+        }
+        $("#btn1").click(function(){
+            $('#demo1').html("Hello")
+            $('#demo1').css("color","blue") 
+        })
+    </script>
+
+</body>
+</html>
